@@ -1,0 +1,138 @@
+/* 全体のスタイル */
+:root {
+  --primary-color: #4285f4;
+  --secondary-color: #34a853;
+  --accent-color: #ea4335;
+  --light-gray: #f8f9fa;
+  --border-color: #dee2e6;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: var(--light-gray);
+}
+
+/* ヘッダーエリア */
+.app-header {
+  background-color: white;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.app-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--primary-color);
+}
+
+/* サイドパネル */
+.side-panel {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+
+/* メインコンテンツエリア */
+.main-content {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+
+/* アップロードエリア */
+.upload-dropzone {
+  border: 2px dashed var(--border-color);
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background-color: var(--light-gray);
+}
+
+.upload-dropzone.drag-over {
+  border-color: var(--primary-color);
+  background-color: rgba(66, 133, 244, 0.1);
+}
+
+.upload-dropzone i {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+/* データプレビューエリア */
+#data-preview-table {
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+#data-preview-table th {
+  background-color: #e9ecef;
+  position: sticky;
+  top: 0;
+}
+
+/* グラフエリア */
+.chart-wrapper {
+  height: 400px;
+  position: relative;
+}
+
+/* プログレスオーバーレイ */
+#progress-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-content {
+  text-align: center;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  max-width: 80%;
+}
+
+.progress {
+  margin-top: 15px;
+  height: 10px;
+  width: 300px;
+}
+
+/* 表リスト */
+#tables-list .list-group-item {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#tables-list .list-group-item:hover {
+  background-color: rgba(66, 133, 244, 0.1);
+}
+
+#tables-list .list-group-item.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+/* レスポンシブ調整 */
+@media (max-width: 768px) {
+  .side-panel {
+    margin-bottom: 20px;
+  }
+  
+  .chart-wrapper {
+    height: 300px;
+  }
+}
